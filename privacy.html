@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="policy.css"></head>
 <body><main><header><a href="/"><img src="img/logo.webp" alt="ProvenSwing" width="720" height="130"></a><nav aria-label="Policy pages"><a href="privacy.html" aria-current="page">Privacy policy</a><a href="delete-data.html">Delete your data</a></nav></header>
 <h1>ProvenSwing privacy policy</h1>
-<p class="muted">Updated 18 November 2026.</p>
+<p class="muted">Updated 21 December 2026.</p>
 <p>ProvenSwing is an independent tennis app (contact: <a href="mailto:support@provenswing.com">support@provenswing.com</a>). You film a stroke; the app builds your swing in 3D and shows it next to a professional's. This policy explains what the app collects, why, and what you can do about it.</p>
 
 <h2>What we collect and why</h2>
@@ -13,8 +13,10 @@
 <li><strong>The stroke you choose.</strong> Only the part of your video you pick (about 3 seconds, with the sound removed) is uploaded to our server to build the 3D model. It is deleted as soon as your result is ready. If an analysis fails, its temporary files are removed when the server's worker shuts down, within minutes. We do not keep your videos, share them or use them to train models.</li>
 <li><strong>Settings sent with the stroke:</strong> the stroke type, whether you play right- or left-handed, your backhand style, the 3D avatar you chose, and technical details of the clip (such as the camera's field of view and the moment of contact). They are used for that analysis only.</li>
 <li><strong>An anonymous account.</strong> The app signs in without a name, email or password. The account is a random identifier, used to check that requests come from the app.</li>
+<li><strong>Your email address, if you sign in with email.</strong> Signing in is optional; it raises the monthly number of free analyses and keeps your swing history in your account. We use your address only to send you one-time sign-in codes and to identify your account. We do not send marketing email and do not share your address.</li>
+<li><strong>Your swing history, if you sign in with email.</strong> For each analysed swing: its date, the stroke type, the avatar you chose, your scores, the measurements and coaching notes for each part of the swing, and how long the analysis took. This is what the app's history and Progress charts show, so they can come back after you sign out or on another phone. It contains no video, no pictures and no 3D model.</li>
 <li><strong>A device identifier.</strong> The app sends a one-way scrambled form (a hash) of your phone's Android ID, and the server scrambles it again before storing it. We use it only to count the free analyses each phone gets per month, so that reinstalling the app does not reset the allowance.</li>
-<li><strong>Analysis counts:</strong> how many analyses were used each month.</li>
+<li><strong>Analysis counts:</strong> how many analyses were used each month, counted per phone and, if you sign in with email, also per account under a one-way scrambled form (a hash) of your email address, so that deleting and recreating an account does not reset the allowance.</li>
 <li><strong>Connection information,</strong> such as IP addresses, which our service providers process to deliver the service and prevent abuse.</li>
 </ul>
 
@@ -22,12 +24,14 @@
 <p>The free app shows an ad from Google AdMob while the server builds your 3D swing. Google may collect and use your device's advertising ID, IP address, approximate location and information about the ads you see, to show and measure ads. In the European Economic Area, the UK and Switzerland, the app asks for your consent first, and you can change your choice in the app under Settings, Ad privacy choices. You can reset or delete your advertising ID in your phone's settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
 <h2>What stays on your phone</h2>
-<p>Your full videos, your 3D results, your progress history and your settings are kept on your phone only. We have no copy of them.</p>
+<p>Your full videos, your 3D results and your settings are kept on your phone only. We have no copy of them. If you do not sign in with email, your progress history is kept on your phone only too.</p>
+<p>If several people sign in on the same phone, the app shows each account only its own swings.</p>
 
 <h2>Service providers</h2>
 <ul>
 <li>Modal (cloud computing): runs the 3D analysis.</li>
-<li>Supabase: the anonymous sign-in and the monthly analysis counts.</li>
+<li>Supabase: sign-in (anonymous and email), the monthly analysis counts and the swing history of email accounts.</li>
+<li>Mailjet: sends the one-time sign-in codes to your email address.</li>
 <li>Google AdMob: advertising, as described above.</li>
 </ul>
 <p>They receive only the information needed for those services. Data is sent over encrypted connections. We do not sell your information, and the app has no third-party analytics.</p>
@@ -37,14 +41,16 @@
 <li>Uploaded strokes: until your result is ready (minutes).</li>
 <li>Monthly analysis counts: deleted after the end of the following month.</li>
 <li>The anonymous account: until you delete your data in the app.</li>
+<li>An email account, its email address and its swing history: until you delete them in the app (a single swing, all your swings, or your whole account).</li>
+<li>Analysis counts linked to a scrambled email address: deleted after the end of the following month.</li>
 </ul>
 
 <h2>Your choices</h2>
-<p>In the app, Settings, Delete all my swings removes your results from your phone, and Delete my data also removes your anonymous account from our server. Uninstalling the app removes everything stored on your phone. See <a href="delete-data.html">how to delete your data</a>.</p>
+<p>In the app, deleting a swing removes it from your phone and, if you are signed in with email, from your account. Settings, Delete all my swings removes all your swings the same way, and Delete my data also removes your account (anonymous or email) and its swing history from our server. When you sign out, you choose whether your swings stay on the phone or are removed from it; their scores stay in your account. Uninstalling the app removes everything stored on your phone. See <a href="delete-data.html">how to delete your data</a>.</p>
 <p>Depending on where you live, you may have rights to access, correct or delete your information, or to object to its use. Email us to make a request.</p>
 
 <h2>Children</h2>
-<p>ProvenSwing is for people aged 13 and over. A parent, guardian or coach may film a younger player: the clip is handled the same way as any other, deleted from our server as soon as the result is ready, and the result is kept only on the phone of the person using the app. Please film children only with their parent's or guardian's permission. The app is not meant to be used by children under 13 themselves, and we do not knowingly collect information from them. If you believe a child under 13 is using the app, email us and we will delete the information.</p>
+<p>ProvenSwing is for people aged 13 and over. A parent, guardian or coach may film a younger player: the clip is handled the same way as any other, deleted from our server as soon as the result is ready, and the 3D result is kept only on the phone of the person using the app (if that person signs in with email, the swing's scores are also kept in their account). Please film children only with their parent's or guardian's permission. The app is not meant to be used by children under 13 themselves, and we do not knowingly collect information from them. If you believe a child under 13 is using the app, email us and we will delete the information.</p>
 <p>In the European Economic Area, the UK and Switzerland, the app asks before showing personalised ads. Players under 16 there should agree only with a parent's or guardian's permission; without consent, ads are not personalised.</p>
 
 <h2>Changes and contact</h2>
